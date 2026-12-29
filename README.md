@@ -12,7 +12,7 @@ Sensor-based puzzle: neon grid, sensor simulator (for emulator), Room for high s
 - `Canvas`, `Slider`, `Button`
 
 ## Screenshot
-![SensorPuzzle](screenshot.png)
+![SensorPuzzle](2.png)
 
 ## How to run
 1. Clone the repository
